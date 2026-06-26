@@ -5,7 +5,7 @@ from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 
 # ==============================================================================
-# 1. TIMELINE & GENERAL CONFIGURATION
+# 1. TIMELINE & GENERAL CONFIGURATION V1
 # ==============================================================================
 START_YEAR = 2026
 YEARS = 20
