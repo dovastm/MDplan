@@ -50,7 +50,7 @@ if run_button:
 
     # Run Section 3.1 & 3.2 Core Calculation Horizon Loops
     for year in range(1, 11):
-        # Apply the specific year return rules
+                # Apply the specific year return rules
         if model_selector == "Fixed Gilt Model (5% Secure Yield)":
             growth_rate = 0.05
         elif model_selector == "Equity Path (7% Return + Early Bear Cycle)" and year in:
